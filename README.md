@@ -117,3 +117,7 @@ Bu proje, zihin için açık kaynaklı bir araştırma laboratuvarıdır. **Etno
   <i>“Başka bir dile sahip olmak, ikinci bir ruha sahip olmaktır.”</i><br>
   <strong>– Şarlman</strong>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
